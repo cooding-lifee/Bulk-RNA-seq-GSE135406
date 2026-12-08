@@ -4,3 +4,6 @@ This repo contains the Bulk-RNA seq data from the dataset GSE135406 (gene expres
 It contains a R script to plot the expression values (FPKM) of a gene of interest across different samples.
 
 
+This is my first REPOOOO!!!
+
+
